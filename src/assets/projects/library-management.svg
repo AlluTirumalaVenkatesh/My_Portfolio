@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1836"/><stop offset="1" stop-color="#050816"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#915eff"/><stop offset="1" stop-color="#00cea8"/></linearGradient></defs>
+<rect width="720" height="460" fill="url(#bg)"/>
+<g fill="#0b0820" stroke="#bf61ff" stroke-width="3">
+<ellipse cx="570" cy="95" rx="80" ry="22"/>
+<path d="M490 95v50c0 12 36 22 80 22s80-10 80-22V95"/>
+<path d="M490 145v50c0 12 36 22 80 22s80-10 80-22v-50"/></g>
+<ellipse cx="570" cy="95" rx="80" ry="22" fill="#915eff" opacity=".5"/>
+<rect x="48" y="300" width="90" height="6" rx="3" fill="url(#ac)"/>
+<text x="48" y="352" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="40" fill="#ffffff">Library Management System</text>
+<text x="48" y="392" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="22" fill="#aaa6c3">Python · SQLite · CRUD</text>
+</svg>

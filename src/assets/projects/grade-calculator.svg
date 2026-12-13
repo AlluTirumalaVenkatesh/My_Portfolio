@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d1836"/><stop offset="1" stop-color="#050816"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#915eff"/><stop offset="1" stop-color="#00cea8"/></linearGradient></defs>
+<rect width="720" height="460" fill="url(#bg)"/>
+<rect x="470" y="70" width="200" height="140" rx="12" fill="#0b0820" stroke="#00cea8" stroke-width="3"/>
+<rect x="470" y="70" width="200" height="26" rx="12" fill="#00cea8"/>
+<text x="486" y="124" font-family="monospace" font-size="16" fill="#00cea8">&gt; GPA: 8.7</text>
+<text x="486" y="150" font-family="monospace" font-size="16" fill="#dfd9ff">&gt; Grade: A</text>
+<text x="486" y="176" font-family="monospace" font-size="16" fill="#dfd9ff">&gt; Standing: Good_</text>
+<rect x="48" y="300" width="90" height="6" rx="3" fill="url(#ac)"/>
+<text x="48" y="352" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="40" fill="#ffffff">Student Grade Calculator</text>
+<text x="48" y="392" font-family="Poppins, Arial, sans-serif" font-weight="500" font-size="22" fill="#aaa6c3">Python · File I/O · CLI</text>
+</svg>
